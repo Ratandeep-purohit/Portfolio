@@ -3,96 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    
-    <title>Page Not Found | Ratandeep Purohit</title>
-    <meta name="title" content="Page Not Found | Ratandeep Purohit">
+    <title>404 Page Not Found | Ratandeep Purohit</title>
     <meta name="description" content="The requested page could not be found.">
-    <meta name="keywords" content="Ratandeep Purohit, Software Engineer, AI Developer, Python, Machine Learning, React, FastAPI, Django">
     <meta name="author" content="Ratandeep Purohit">
     <link rel="canonical" href="https://ratandeep-purohit.github.io/Portfolio/404.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ratandeep-purohit.github.io/Portfolio/404.html">
-    <meta property="og:title" content="Page Not Found | Ratandeep Purohit">
+    <meta property="og:title" content="404 Page Not Found | Ratandeep Purohit">
     <meta property="og:description" content="The requested page could not be found.">
-    <meta property="og:image" content="https://ratandeep-purohit.github.io/Portfolio/burnout-x.png">
+    <meta property="og:image" content="https://ratandeep-purohit.github.io/Portfolio/photos/pic.jpg">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://ratandeep-purohit.github.io/Portfolio/404.html">
-    <meta property="twitter:title" content="Page Not Found | Ratandeep Purohit">
-    <meta property="twitter:description" content="The requested page could not be found.">
-    <meta property="twitter:image" content="https://ratandeep-purohit.github.io/Portfolio/burnout-x.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ratandeep-purohit.github.io/Portfolio/404.html">
+    <meta name="twitter:title" content="404 Page Not Found | Ratandeep Purohit">
+    <meta name="twitter:description" content="The requested page could not be found.">
+    <meta name="twitter:image" content="https://ratandeep-purohit.github.io/Portfolio/photos/pic.jpg">
 
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-
-    <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=3.0">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=7.0">
     
 </head>
 <body>
-    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
-        <i class="fas fa-moon"></i>
-    </button>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <header class="header">
-        <nav class="navbar container">
-            <a href="index.html" class="logo" aria-label="Ratandeep Purohit Logo">RP<span class="dot">.</span></a>
-            <ul class="nav-links">
-                <li><a href="index.html" data-page="home">Home</a></li>
-                <li><a href="about-ratandeep.html" data-page="about-ratandeep">Profile</a></li>
-                <li><a href="about.html" data-page="about">About</a></li>
-                <li><a href="skills.html" data-page="skills">Skills</a></li>
-                <li><a href="projects.html" data-page="projects">Projects</a></li>
-                <li><a href="experience.html" data-page="experience">Experience</a></li>
-                <li><a href="achievements.html" data-page="achievements">Achievements</a></li>
-                <li><a href="contact.html" class="btn-contact" data-page="contact">Hire Me</a></li>
+    <header class="site-header">
+        <nav class="nav-bar container" aria-label="Primary Navigation">
+            <a href="index.html" class="brand" aria-label="Ratandeep Purohit Home">
+                <span class="brand-mark" aria-hidden="true">RP</span>
+                <span>Ratandeep Purohit</span>
+            </a>
+
+            <ul class="nav-menu" id="primary-nav">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-resume-mobile">
+                    <a href="https://drive.google.com/file/d/1YIydFYZQdU5PbP8gW9bLxcF25MDIBzRm/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg> View Resume
+                    </a>
+                </li>
             </ul>
-            <div class="hamburger" aria-label="Toggle Menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+
+            <div class="nav-actions">
+                <a href="https://drive.google.com/file/d/1YIydFYZQdU5PbP8gW9bLxcF25MDIBzRm/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm btn-resume-desktop">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg> Resume
+                </a>
+                <button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+                    <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                </button>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
             </div>
         </nav>
     </header>
-    <main>
 
-<section class="section" style="padding-top: 150px; text-align: center; min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center;">
-    <div class="container">
-        <h1 class="section-title" style="font-size: 6rem; margin-bottom: 10px;"><span class="highlight">404</span></h1>
-        <h2 style="font-size: 2rem; margin-bottom: 20px;">Page Not Found</h2>
-        <p style="color: var(--text-muted); margin-bottom: 40px; max-width: 500px; margin-left: auto; margin-right: auto;">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
-        <a href="index.html" class="btn btn-primary"><i class="fas fa-home"></i> Return to Home</a>
-    </div>
-</section>
-
-    </main>
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">RP<span class="dot">.</span></div>
-                <div class="footer-socials">
-                    <a href="https://github.com/Ratandeep-purohit" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/ratandeep-purohit-ab0309304/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:Rajatpurohit183@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                </div>
-                <div class="footer-links">
-                    <a href="about-ratandeep.html">Profile</a> | <a href="sitemap.xml">Sitemap</a> | <a href="resume.pdf" target="_blank">Resume</a>
+    <main id="main-content">
+        <section class="section" style="padding-block: 96px; text-align: center;">
+            <div class="container" style="max-width: 560px;">
+                <span class="section-eyebrow">404 Error</span>
+                <h1 class="page-title">Page Not Found</h1>
+                <p style="color: var(--text-secondary); margin-bottom: 28px;">
+                    The requested URL could not be found on this site. It may have been moved or removed.
+                </p>
+                <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+                    <a href="index.html" class="btn btn-primary">Return Home</a>
+                    <a href="projects.html" class="btn btn-secondary">View Projects</a>
                 </div>
             </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-identity">
+                    <strong>Ratandeep Purohit</strong>
+                    <span>Software Engineer I &middot; Backend Systems &amp; Applied AI/ML</span>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer Navigation">
+                    <a href="projects.html">Projects</a>
+                    <a href="experience.html">Experience</a>
+                    <a href="about-ratandeep.html">Public Profile</a>
+                    <a href="https://github.com/ratandeep-purohit" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ratandeep-purohit-ab0309304/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:rajatpurohit183@outlook.com">Email</a>
+                    <a href="https://drive.google.com/file/d/1YIydFYZQdU5PbP8gW9bLxcF25MDIBzRm/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
+                    <a href="sitemap.xml">Sitemap</a>
+                </nav>
+            </div>
+
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year"></span> Ratandeep Purohit. All rights reserved.</p>
-                <p>Designed & Built with <i class="fas fa-heart highlight-text"></i></p>
+                <p>&copy; <span id="current-year">2026</span> Ratandeep Purohit. All rights reserved.</p>
+                <p>Bengaluru / Ahmedabad, India</p>
             </div>
         </div>
     </footer>
-    <script src="script.js" defer></script>
+
+    <script src="script.js?v=7.0" defer></script>
 </body>
 </html>

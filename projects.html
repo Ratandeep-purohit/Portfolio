@@ -3,359 +3,534 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    
-    <title>Projects Portfolio | Ratandeep Purohit</title>
-    <meta name="title" content="Projects Portfolio | Ratandeep Purohit">
-    <meta name="description" content="View case studies and technical details of projects built by Ratandeep Purohit including BURNOUT-X and Seekora.">
-    <meta name="keywords" content="Ratandeep Purohit, Software Engineer, AI Developer, Python, Machine Learning, React, FastAPI, Django">
+    <title>Projects & Case Studies | Ratandeep Purohit</title>
+    <meta name="description" content="Technical case studies by Ratandeep Purohit: Multi-Agent SalesOps Arena, RELAY AI, Voice Cloning Detection, Seekora Search Engine, and BURNOUT-X.">
     <meta name="author" content="Ratandeep Purohit">
     <link rel="canonical" href="https://ratandeep-purohit.github.io/Portfolio/projects.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ratandeep-purohit.github.io/Portfolio/projects.html">
-    <meta property="og:title" content="Projects Portfolio | Ratandeep Purohit">
-    <meta property="og:description" content="View case studies and technical details of projects built by Ratandeep Purohit including BURNOUT-X and Seekora.">
-    <meta property="og:image" content="https://ratandeep-purohit.github.io/Portfolio/burnout-x.png">
+    <meta property="og:title" content="Projects & Case Studies | Ratandeep Purohit">
+    <meta property="og:description" content="Technical case studies by Ratandeep Purohit: Multi-Agent SalesOps Arena, RELAY AI, Voice Cloning Detection, Seekora Search Engine, and BURNOUT-X.">
+    <meta property="og:image" content="https://ratandeep-purohit.github.io/Portfolio/photos/voice-clone.png">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://ratandeep-purohit.github.io/Portfolio/projects.html">
-    <meta property="twitter:title" content="Projects Portfolio | Ratandeep Purohit">
-    <meta property="twitter:description" content="View case studies and technical details of projects built by Ratandeep Purohit including BURNOUT-X and Seekora.">
-    <meta property="twitter:image" content="https://ratandeep-purohit.github.io/Portfolio/burnout-x.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ratandeep-purohit.github.io/Portfolio/projects.html">
+    <meta name="twitter:title" content="Projects & Case Studies | Ratandeep Purohit">
+    <meta name="twitter:description" content="Technical case studies by Ratandeep Purohit: Multi-Agent SalesOps Arena, RELAY AI, Voice Cloning Detection, Seekora Search Engine, and BURNOUT-X.">
+    <meta name="twitter:image" content="https://ratandeep-purohit.github.io/Portfolio/photos/voice-clone.png">
 
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-
-    <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=3.0">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=7.0">
     
 </head>
 <body>
-    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
-        <i class="fas fa-moon"></i>
-    </button>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <header class="header">
-        <nav class="navbar container">
-            <a href="index.html" class="logo" aria-label="Ratandeep Purohit Logo">RP<span class="dot">.</span></a>
-            <ul class="nav-links">
-                <li><a href="index.html" data-page="home">Home</a></li>
-                <li><a href="about-ratandeep.html" data-page="about-ratandeep">Profile</a></li>
-                <li><a href="about.html" data-page="about">About</a></li>
-                <li><a href="skills.html" data-page="skills">Skills</a></li>
-                <li><a href="projects.html" data-page="projects">Projects</a></li>
-                <li><a href="experience.html" data-page="experience">Experience</a></li>
-                <li><a href="achievements.html" data-page="achievements">Achievements</a></li>
-                <li><a href="contact.html" class="btn-contact" data-page="contact">Hire Me</a></li>
+    <header class="site-header">
+        <nav class="nav-bar container" aria-label="Primary Navigation">
+            <a href="index.html" class="brand" aria-label="Ratandeep Purohit Home">
+                <span class="brand-mark" aria-hidden="true">RP</span>
+                <span>Ratandeep Purohit</span>
+            </a>
+
+            <ul class="nav-menu" id="primary-nav">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-resume-mobile">
+                    <a href="https://drive.google.com/file/d/1YIydFYZQdU5PbP8gW9bLxcF25MDIBzRm/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg> View Resume
+                    </a>
+                </li>
             </ul>
-            <div class="hamburger" aria-label="Toggle Menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+
+            <div class="nav-actions">
+                <a href="https://drive.google.com/file/d/1YIydFYZQdU5PbP8gW9bLxcF25MDIBzRm/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm btn-resume-desktop">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg> Resume
+                </a>
+                <button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+                    <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                </button>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
             </div>
         </nav>
     </header>
-    <main>
 
-        <!-- ═══════════════════════ PAGE HERO ═══════════════════════ -->
-        <section class="page-hero" aria-label="Projects Hero Section">
-            <div class="orb orb-1"></div>
-            <div class="orb orb-2"></div>
-            
-            <div class="container page-hero-container">
-                <span class="section-badge" data-aos="fade-down">My Work</span>
-                <h1 class="page-title" data-aos="fade-up" data-aos-delay="100">Enterprise <span class="gradient-text">Case Studies</span></h1>
-                <p class="page-subtitle" data-aos="fade-up" data-aos-delay="200">
-                    A deep dive into the systems I've engineered. From multi-agent reinforcement learning arenas to predictive healthcare platforms and distributed search engines.
-                </p>
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <span class="section-eyebrow">Projects &amp; Case Studies</span>
+                <h1 class="page-title">Technical Case Studies</h1>
+                <p class="page-lead">Architectural breakdowns of selected software systems, detailing problem framing, implementation choices, trade-offs, and verified outcomes.</p>
             </div>
         </section>
 
-        <!-- ═══════════════════════ PROJECTS GRID & FILTER ═══════════════════════ -->
-        <section class="section" aria-label="Projects Showcase">
+        <section class="section">
             <div class="container">
-                
-                <!-- Filters -->
-                <div class="project-filters-premium" data-aos="fade-up">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="ai">AI / Gen AI</button>
-                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-                    <button class="filter-btn" data-filter="backend">Backend Arch</button>
-                    <button class="filter-btn" data-filter="cybersec">Cyber Security</button>
+                <div class="segmented-control" role="group" aria-label="Filter projects by domain" data-filter-group style="margin-bottom: 36px;">
+                    <span class="segmented-thumb" aria-hidden="true"></span>
+                    <button type="button" class="segmented-btn active" data-filter="all" aria-pressed="true">All Systems</button>
+                    <button type="button" class="segmented-btn" data-filter="ai" aria-pressed="false">AI / ML &amp; Agents</button>
+                    <button type="button" class="segmented-btn" data-filter="backend" aria-pressed="false">Backend &amp; Architecture</button>
+                    <button type="button" class="segmented-btn" data-filter="fullstack" aria-pressed="false">Full Stack</button>
                 </div>
 
-                <div class="projects-grid projects-grid-page">
-                    
-                    <!-- Project 1: BURNOUT-X -->
-                    <article class="project-card" data-category="ai fullstack" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="photos/burnout-x.png" alt="BURNOUT-X AI Dashboard" loading="lazy">
-                            <div class="project-category-tag">AI / Full Stack</div>
+                <div class="case-studies-stack">
+
+                    <!-- 1. Multi-Agent SalesOps Arena -->
+                    <article class="case-study" id="salesops" data-project-item data-categories="ai backend">
+                        <header class="case-study-header">
+                            <div>
+                                <span class="section-eyebrow">Case Study 01 &middot; Multi-Agent Reinforcement Learning</span>
+                                <h2 class="case-study-title">Multi-Agent SalesOps Arena</h2>
+                                <p class="case-study-subtitle">An OpenEnv reinforcement learning environment modeling competing Sales, Finance, and Compliance incentives with Bellman Q-Learning and human-in-the-loop arbitration.</p>
+                            </div>
+                            <div class="case-study-links">
+                                <a href="https://github.com/Ratandeep-purohit/Multi-Agent-SalesOps" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.67.42.36.79 1.07.79 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub</a>
+                                <a href="https://huggingface.co/spaces/Ratandeep-purohit/Multi-Agent-SalesOps" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Live Demo</a>
+                            </div>
+                        </header>
+
+                        <figure class="case-study-diagram">
+                            <svg viewBox="0 0 820 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-Agent SalesOps Arena Architecture Diagram">
+  <rect width="820" height="270" fill="#F8FAFC"/>
+  <defs>
+    <marker id="arrow-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <!-- Environment -->
+  <rect x="24" y="88" width="144" height="94" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="96" y="114" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#111827">OpenEnv CRM</text>
+  <text x="96" y="134" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#475569">deal_value, risk</text>
+  <text x="96" y="150" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#475569">lead_score, budget</text>
+  <text x="96" y="166" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#475569">acquisition_cost</text>
+
+  <!-- Agents -->
+  <rect x="214" y="24" width="150" height="58" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="289" y="48" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#1E3A8A">Sales Agent</text>
+  <text x="289" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#1D4ED8">Maximize revenue</text>
+
+  <rect x="214" y="106" width="150" height="58" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="289" y="130" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#1E3A8A">Finance Agent</text>
+  <text x="289" y="148" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#1D4ED8">Protect CAC &amp; margin</text>
+
+  <rect x="214" y="188" width="150" height="58" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="289" y="212" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#1E3A8A">Compliance Agent</text>
+  <text x="289" y="230" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#1D4ED8">Mitigate policy risk</text>
+
+  <!-- Arbitration -->
+  <rect x="412" y="76" width="174" height="118" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="499" y="104" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#111827">Arbitration Engine</text>
+  <text x="499" y="124" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#475569">Weighted agent votes</text>
+  <text x="499" y="141" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#475569">Risk &amp; budget dampeners</text>
+  <text x="499" y="158" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#475569">Mistral-7B reasoning</text>
+  <text x="499" y="175" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#065F46">+ Human-in-the-Loop</text>
+
+  <!-- Reward & Q-Learning -->
+  <rect x="634" y="42" width="162" height="74" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="715" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#065F46">Reward Engine</text>
+  <text x="715" y="86" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">Rev - ExpCost - Risk</text>
+  <text x="715" y="101" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">+ Alignment Bonus</text>
+
+  <rect x="634" y="154" width="162" height="74" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="715" y="182" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#111827">Bellman Q-Learning</text>
+  <text x="715" y="200" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#475569">Policy weight updates</text>
+  <text x="715" y="216" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#475569">JSON Q-Table replay</text>
+
+  <!-- Arrows -->
+  <path d="M 168 115 L 210 58" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+  <path d="M 168 135 L 210 135" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+  <path d="M 168 155 L 210 212" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+
+  <path d="M 364 53 L 408 110" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+  <path d="M 364 135 L 408 135" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+  <path d="M 364 217 L 408 160" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+
+  <path d="M 586 115 L 630 82" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+  <path d="M 715 116 L 715 150" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-s)"/>
+  <path d="M 634 191 L 590 168" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow-s)"/>
+</svg>
+                            <figcaption>System flow: CRM lead state enters three competing utility agents, passes through weighted arbitration with budget/risk dampeners, and updates policy weights via Bellman Q-Learning.</figcaption>
+                        </figure>
+
+                        <div class="case-study-grid">
+                            <div class="case-study-block">
+                                <h3>Problem Statement</h3>
+                                <p>Enterprise sales operations balance conflicting goals: Sales pushes deal volume, Finance protects Customer Acquisition Cost and budget reserves, and Compliance prevents regulatory risk. Single-agent policies tend to collapse into either overly aggressive spending or overly conservative rejections.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Architecture &amp; Environment</h3>
+                                <p>Built on OpenEnv with a continuous lead observation space (<code>deal_value</code>, <code>risk_score</code>, <code>lead_score</code>, <code>urgency</code>, <code>acquisition_cost</code>) and an 8-action discrete space (<code>pursue_lead</code>, <code>nurture_lead</code>, <code>reject_lead</code>, <code>escalate_to_enterprise</code>, <code>offer_discount</code>, <code>request_more_info</code>, <code>notify_compliance</code>, <code>schedule_demo</code>).</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Engineering Decisions &amp; Arbitration</h3>
+                                <p>Rather than averaging objectives upfront, each specialized agent argues its local incentive with a confidence score. The Arbitration Engine applies economy-aware dampeners (suppressing Sales weights when <code>risk_score &gt; 0.65</code> or <code>budget_remaining &lt; 20%</code>) and supports Mistral-7B reasoning plus human-in-the-loop conflict resolution.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Reward Shaping &amp; Results</h3>
+                                <p>Dynamic reward calculation (<code>Revenue - Exponential Budget Cost - Risk Penalty + Alignment Bonus</code>) drives JSON-persisted Bellman Q-table updates across Easy, Medium, and Hard crisis tasks. In the repository&rsquo;s 100-episode benchmark, the Multi-Agent RL policy achieved <strong>+4,800.00</strong> average reward (1.60 conversions, 0.30 risk incidents) versus <strong>-16,327.23</strong> for Greedy and <strong>-24,267.75</strong> for Random baselines.</p>
+                            </div>
                         </div>
-                        <div class="project-body">
-                            <h3>BURNOUT-X</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> High enterprise turnover due to undetected employee burnout.
+
+                        <footer class="case-study-footer">
+                            <div class="tag-list">
+                                <span class="tag">Python</span>
+                                <span class="tag">OpenEnv</span>
+                                <span class="tag">Bellman Q-Learning</span>
+                                <span class="tag">Mistral-7B</span>
+                                <span class="tag">Streamlit</span>
+                                <span class="tag">Docker</span>
                             </div>
-                            <p>Enterprise AI system predicting employee burnout risk <strong>4 weeks early</strong> using multi-modal signal processing (XGBoost + SHAP). Integrates a high-performance React dashboard with real-time risk analytics.</p>
-                            <div class="project-tags">
-                                <span>Python</span><span>FastAPI</span><span>React</span><span>XGBoost</span><span>Tailwind</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/AETHER" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                                    <i class="fab fa-github"></i> Source Code
-                                </a>
-                            </div>
-                        </div>
+                            <span style="font-size: 0.8125rem; color: var(--text-muted);">Role: Sole author &mdash; environment design, arbitration, reward shaping, benchmark &amp; UI</span>
+                        </footer>
                     </article>
 
-                    <!-- Project 2: Multi-Agent SalesOps Arena -->
-                    <article class="project-card" data-category="ai backend" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1200&auto=format&fit=crop" alt="Multi-Agent RL Arena" loading="lazy">
-                            <div class="project-category-tag">Reinforcement Learning / Gen AI</div>
+                    <!-- 2. RELAY AI -->
+                    <article class="case-study" id="relay-ai" data-project-item data-categories="ai backend fullstack">
+                        <header class="case-study-header">
+                            <div>
+                                <span class="section-eyebrow">Case Study 02 &middot; Workflow Orchestration Prototype</span>
+                                <h2 class="case-study-title">RELAY AI</h2>
+                                <p class="case-study-subtitle">A local-first workflow orchestration platform translating natural-language instructions into structured, dependency-checked, human-reviewed execution plans.</p>
+                            </div>
+                            <div class="case-study-links">
+                                <a href="https://github.com/Ratandeep-purohit/relay-ai" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.67.42.36.79 1.07.79 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub</a>
+                            </div>
+                        </header>
+
+                        <figure class="case-study-diagram">
+                            <svg viewBox="0 0 820 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RELAY AI Workflow Orchestration Pipeline Diagram">
+  <rect width="820" height="230" fill="#F8FAFC"/>
+  <defs>
+    <marker id="arrow-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect x="20" y="65" width="136" height="96" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="88" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#111827">1. Planner</text>
+  <text x="88" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Natural instruction</text>
+  <text x="88" y="128" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Rule extraction</text>
+  <text x="88" y="144" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Step dependencies</text>
+
+  <rect x="180" y="65" width="144" height="96" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="252" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">2. Validation</text>
+  <text x="252" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#1D4ED8">Graph &amp; cycle checks</text>
+  <text x="252" y="128" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#1D4ED8">Threshold policy rules</text>
+  <text x="252" y="144" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#1D4ED8">Clarification gates</text>
+
+  <rect x="348" y="65" width="142" height="96" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="419" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#065F46">3. Human Review</text>
+  <text x="419" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">Canonical snapshot</text>
+  <text x="419" y="128" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">Approval / rejection</text>
+  <text x="419" y="144" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">Stale detection</text>
+
+  <rect x="514" y="65" width="142" height="96" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="585" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#111827">4. Execution Sim</text>
+  <text x="585" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Immutable run state</text>
+  <text x="585" y="128" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">0-3 bounded retries</text>
+  <text x="585" y="144" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Manual recovery</text>
+
+  <rect x="680" y="65" width="120" height="96" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="740" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#111827">5. Persistence</text>
+  <text x="740" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">FastAPI + SQLite</text>
+  <text x="740" y="128" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Optimistic locking</text>
+  <text x="740" y="144" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Run monitoring</text>
+
+  <path d="M 156 113 L 176 113" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-r)"/>
+  <path d="M 324 113 L 344 113" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-r)"/>
+  <path d="M 490 113 L 510 113" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-r)"/>
+  <path d="M 656 113 L 676 113" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-r)"/>
+
+  <text x="410" y="198" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="#64748B">Local-first Next.js + TypeScript UI with automatic fallback to read-only browser recovery copy if FastAPI is offline</text>
+</svg>
+                            <figcaption>RELAY AI pipeline: deterministic local rule planning, structural/policy validation, canonical-snapshot human review, immutable dry-run execution, and FastAPI + SQLite persistence.</figcaption>
+                        </figure>
+
+                        <div class="case-study-grid">
+                            <div class="case-study-block">
+                                <h3>Problem Statement</h3>
+                                <p>Teams receive operational requests as unstructured messages and manually translate them into tasks, approvals, and follow-ups. Generic LLM wrappers risk silent hallucinations, missing dependencies, or executing sensitive steps without explicit human sign-off.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Technical Implementation</h3>
+                                <p>Built with Next.js, React, and TypeScript on the frontend (<code>src/lib/planning/</code>, <code>validation/</code>, <code>execution/</code>) backed by a local FastAPI + SQLite persistence service. The planner extracts intents, roles, dependencies, and clarification questions deterministically, isolating future LLM provider interfaces.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Key Engineering Decisions</h3>
+                                <p>Enforced strict workflow safety boundaries: structural validation detects cycles and missing inputs; human review captures a canonical workflow snapshot and marks prior approvals stale on material edits; dry-run runs freeze step snapshots with deterministic integrity fingerprints, 0&ndash;3 bounded retries, and dependency-safe manual recovery.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Honest Scope &amp; Current Status</h3>
+                                <p>Currently a <strong>local prototype</strong> (Phases 1&ndash;7 implemented with automated Node tests for planning, validation, approval, and execution). Backend updates use optimistic version checks with automatic read-only localStorage recovery if the API is unreachable; external SaaS integrations and production multi-tenant auth are intentionally deferred.</p>
+                            </div>
                         </div>
-                        <div class="project-body">
-                            <h3>Multi-Agent SalesOps Arena</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Sales operations face conflicting optimization goals (Revenue vs Cost vs Risk) that single agents cannot resolve.
+
+                        <footer class="case-study-footer">
+                            <div class="tag-list">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">React</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">SQLite</span>
                             </div>
-                            <p>An advanced Enterprise Reinforcement Learning environment built with OpenEnv. Simulates corporate CRM dynamics where independent AI agents (Sales, Finance, Compliance) develop optimal business decision policies through interaction, Bellman Q-Learning, and a Hugging Face Mistral-7B reasoning layer.</p>
-                            <div class="project-tags">
-                                <span>Python</span><span>OpenEnv</span><span>RL</span><span>Mistral-7B</span><span>Streamlit</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/Multi-Agent-SalesOps" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                                    <i class="fab fa-github"></i> GitHub Repo
-                                </a>
-                                <a href="https://huggingface.co/spaces/Ratandeep-purohit/Multi-Agent-SalesOps" target="_blank" rel="noopener noreferrer" class="proj-link-btn proj-link-secondary">
-                                    <i class="fas fa-play"></i> Live HF Demo
-                                </a>
-                            </div>
-                        </div>
+                            <span style="font-size: 0.8125rem; color: var(--text-muted);">Role: Architecture, planner/validation/execution engines, FastAPI persistence &amp; tests</span>
+                        </footer>
                     </article>
 
-                    <!-- Project 3: LibraTech -->
-                    <article class="project-card" data-category="fullstack backend" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1200&auto=format&fit=crop" alt="LibraTech Library Management System" loading="lazy">
-                            <div class="project-category-tag">Full Stack / Enterprise LMS</div>
+                    <!-- 3. Voice Cloning Detection -->
+                    <article class="case-study" id="voice-guard" data-project-item data-categories="ai backend fullstack">
+                        <header class="case-study-header">
+                            <div>
+                                <span class="section-eyebrow">Case Study 03 &middot; Audio Forensics &amp; Security</span>
+                                <h2 class="case-study-title">AI-Powered Voice Cloning Detection &amp; Prevention System</h2>
+                                <p class="case-study-subtitle">A security platform pairing AASIST deep learning voice spoofing detection with deterministic risk scoring, policy enforcement, and analyst alert workflows.</p>
+                            </div>
+                            <div class="case-study-links">
+                                <a href="https://github.com/Ratandeep-purohit/AI-Powered-Voice-Cloning-Detection-System" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.67.42.36.79 1.07.79 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub</a>
+                                <a href="https://ai-powered-voice-cloning-detection.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Live Demo</a>
+                            </div>
+                        </header>
+
+                        <figure class="case-study-diagram">
+                            <div class="browser-frame"><div class="browser-bar" aria-hidden="true"><div class="browser-dots"><span></span><span></span><span></span></div><div class="browser-url">https://ai-powered-voice-cloning-detection.vercel.app</div></div><button type="button" class="zoom-trigger" data-zoom-src="photos/voice-clone.webp" data-zoom-caption="VoiceGuard AI synthetic speech analysis and risk scoring dashboard" aria-label="Expand screenshot: VoiceGuard AI synthetic speech analysis and risk scoring dashboard"><div class="browser-viewport"><picture><source srcset="photos/voice-clone.webp" type="image/webp"><img src="photos/voice-clone.png" alt="VoiceGuard AI synthetic speech analysis and risk scoring dashboard" width="1920" height="869" loading="lazy" decoding="async"></picture></div></button></div>
+                            <figcaption>Frontend interface for live audio spoofing probability analysis and policy response states. Click image to expand.</figcaption>
+                        </figure>
+
+                        <div class="case-study-grid">
+                            <div class="case-study-block">
+                                <h3>Problem Statement</h3>
+                                <p>Synthetic voice cloning enables executive impersonation and social engineering over audio channels. Security teams need not just a raw model score, but validated audio intake, repeatable risk classification, policy-controlled holds, and auditable investigation workflows.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Architecture &amp; Stack</h3>
+                                <p>React + TypeScript + Vite + Tailwind frontend communicating with a FastAPI + SQLAlchemy + Alembic + PostgreSQL backend, using PyTorch, torchaudio, librosa, and WebRTC VAD for audio preprocessing and AASIST-family anti-spoofing inference, plus WebSockets for live analysis updates.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Security &amp; Engineering Decisions</h3>
+                                <p>Separated the probabilistic ML signal from a deterministic <strong>Risk Engine</strong> (<code>SAFE</code> to <code>CRITICAL</code>) and <strong>Policy Engine</strong> so enforcement cannot be bypassed by an LLM copilot (kept strictly advisory). Implemented JWT + Argon2 auth, server-side RBAC, organization isolation, request correlation IDs, and readiness probes.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Challenges &amp; Verification</h3>
+                                <p>Handled external AASIST checkpoint loading cleanly outside Git for Hugging Face Docker Spaces and Render/Vercel split deployment, paired with Phase 12/13 validation scripts checking pipeline readiness, FFmpeg availability, and frontend build/lint/test gates.</p>
+                            </div>
                         </div>
-                        <div class="project-body">
-                            <h3>LibraTech</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Educational institutions face fragmented cataloging, fee tracking, and stock visibility.
+
+                        <footer class="case-study-footer">
+                            <div class="tag-list">
+                                <span class="tag">PyTorch</span>
+                                <span class="tag">AASIST</span>
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">PostgreSQL</span>
+                                <span class="tag">WebSockets</span>
+                                <span class="tag">React / TypeScript</span>
+                                <span class="tag">Docker</span>
                             </div>
-                            <p>A comprehensive, enterprise-ready Library Management System (LMS). Features real-time book circulation tracking, automated overdue fine calculation, dynamic time-range analytics dashboards, and integrated fee collection. Built with strict Role-Based Access Control and a premium Glassmorphism interface.</p>
-                            <div class="project-tags">
-                                <span>Flask 3.0</span><span>SQLAlchemy</span><span>MySQL 8.0</span><span>Tailwind CSS</span><span>OpenPyXL</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/libratech" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                                    <i class="fab fa-github"></i> GitHub Repo
-                                </a>
-                            </div>
-                        </div>
+                            <span style="font-size: 0.8125rem; color: var(--text-muted);">Deployment: Vercel (Frontend) &amp; Render / HF Docker Space (Backend)</span>
+                        </footer>
                     </article>
 
-                    <!-- Project 4: Seekora -->
-                    <article class="project-card" data-category="fullstack backend" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?q=80&w=800&auto=format&fit=crop" alt="Seekora Search Engine" loading="lazy">
-                            <div class="project-category-tag">Full Stack Architecture</div>
+                    <!-- 4. Seekora -->
+                    <article class="case-study" id="seekora" data-project-item data-categories="backend fullstack">
+                        <header class="case-study-header">
+                            <div>
+                                <span class="section-eyebrow">Case Study 04 &middot; Information Retrieval &amp; Crawling</span>
+                                <h2 class="case-study-title">Seekora &mdash; Intelligent Search Engine</h2>
+                                <p class="case-study-subtitle">A two-stage federated search system combining weighted MySQL inverted indexing with a compliant, rate-limited live discovery crawler.</p>
+                            </div>
+                            <div class="case-study-links">
+                                <a href="https://github.com/Ratandeep-purohit/Seekora" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.67.42.36.79 1.07.79 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub</a>
+                            </div>
+                        </header>
+
+                        <figure class="case-study-diagram">
+                            <svg viewBox="0 0 820 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seekora Two-Stage Search Architecture Diagram">
+  <rect width="820" height="230" fill="#F8FAFC"/>
+  <defs>
+    <marker id="arrow-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect x="20" y="68" width="145" height="90" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="92" y="95" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#111827">NLP Query Pipeline</text>
+  <text x="92" y="114" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Spell correction</text>
+  <text x="92" y="130" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Stopword removal</text>
+  <text x="92" y="146" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Token stemming</text>
+
+  <rect x="195" y="68" width="165" height="90" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="277" y="95" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">Stage 1: MySQL Index</text>
+  <text x="277" y="114" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#1D4ED8">Title 10x · Meta 5x</text>
+  <text x="277" y="130" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#1D4ED8">Alt 3x · Body 1x</text>
+  <text x="277" y="146" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#1D4ED8">24h Freshness 1.2x</text>
+
+  <rect x="392" y="68" width="196" height="90" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="490" y="93" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#111827">Stage 2: Live Crawler</text>
+  <text x="490" y="110" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">Triggered if results &lt; 10</text>
+  <text x="490" y="126" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">robots.txt + 1 req/s limiter</text>
+  <text x="490" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#475569">10-worker ThreadPool</text>
+
+  <rect x="620" y="68" width="180" height="90" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="710" y="95" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#065F46">Federated API Output</text>
+  <text x="710" y="114" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">Web · Images · Videos</text>
+  <text x="710" y="130" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">Query latency &amp; stats</text>
+  <text x="710" y="146" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#047857">Django REST + React UI</text>
+
+  <path d="M 165 113 L 191 113" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-k)"/>
+  <path d="M 360 113 L 388 113" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-k)"/>
+  <path d="M 588 113 L 616 113" fill="none" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow-k)"/>
+  <path d="M 277 68 C 277 32, 710 32, 710 64" fill="none" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arrow-k)"/>
+  <text x="494" y="28" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" fill="#64748B">Fast local hit (&gt;= 10 results) skips live crawl</text>
+</svg>
+                            <figcaption>Two-stage search architecture: NLP query processing queries the local MySQL index first and triggers parallel robots.txt-compliant live crawling when local hits fall below threshold.</figcaption>
+                        </figure>
+
+                        <div class="case-study-grid">
+                            <div class="case-study-block">
+                                <h3>Problem Statement</h3>
+                                <p>Custom search indexes return empty results for unseen topics unless backed by live discovery, whereas naive web scrapers trigger IP bans, duplicate URLs, and ignore <code>robots.txt</code> rules.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Technical Implementation</h3>
+                                <p>Built with Django REST Framework and MySQL on the backend and React + TypeScript + TanStack Query on the frontend. Implements an NLP query processor (spell correction, stopword removal, stemming) and weighted SQL ranking (Title 10&times;, Meta 5&times;, Alt text 3&times;, Body 1&times;, 24h freshness 1.2&times;).</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Crawler Reliability &amp; Ethics</h3>
+                                <p>When local index hits are fewer than 10, a 10-worker <code>ThreadPoolExecutor</code> discovers candidate URLs, checks <code>urllib.robotparser</code> permissions, enforces a 1 req/sec per-host rate limit with exponential backoff, normalizes redirects, and indexes web, image, and video metadata.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>Outcomes</h3>
+                                <p>Returns federated Web, Images, and Videos views alongside live query execution latency and crawl telemetry (URLs discovered, crawled, blocked, and failed) without fabricated results.</p>
+                            </div>
                         </div>
-                        <div class="project-body">
-                            <h3>Seekora Search Engine</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Need for a highly scalable, custom internal indexing solution.
+
+                        <footer class="case-study-footer">
+                            <div class="tag-list">
+                                <span class="tag">Python</span>
+                                <span class="tag">Django REST</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">React</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">TanStack Query</span>
                             </div>
-                            <p>Industry-standard distributed search engine featuring a custom high-throughput crawler, a Lucene-based inverted indexer, and a hybrid ranking system.</p>
-                            <div class="project-tags">
-                                <span>Django</span><span>React</span><span>TypeScript</span><span>MySQL</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/Seekora" target="_blank" rel="noopener noreferrer" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
-                            </div>
-                        </div>
+                            <span style="font-size: 0.8125rem; color: var(--text-muted);">Role: Crawler engine, NLP query processor, ranking schema &amp; React client</span>
+                        </footer>
                     </article>
 
-                    <!-- Project 4: SentinelLite -->
-                    <article class="project-card" data-category="cybersec backend" data-aos="fade-up" data-aos-delay="100">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop" alt="SentinelLite Cybersecurity" loading="lazy">
-                            <div class="project-category-tag">Cyber Security</div>
+                    <!-- 5. BURNOUT-X (AETHER) -->
+                    <article class="case-study" id="burnout-x" data-project-item data-categories="ai fullstack">
+                        <header class="case-study-header">
+                            <div>
+                                <span class="section-eyebrow">Case Study 05 &middot; Applied Machine Learning</span>
+                                <h2 class="case-study-title">BURNOUT-X (AETHER)</h2>
+                                <p class="case-study-subtitle">An explainable machine learning service for predicting burnout risk using multi-modal behavioral features, XGBoost, and SHAP attribution.</p>
+                            </div>
+                            <div class="case-study-links">
+                                <a href="https://github.com/Ratandeep-purohit/AETHER" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.67.42.36.79 1.07.79 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub</a>
+                            </div>
+                        </header>
+
+                        <figure class="case-study-diagram">
+                            <div class="browser-frame"><div class="browser-bar" aria-hidden="true"><div class="browser-dots"><span></span><span></span><span></span></div><div class="browser-url">github.com/Ratandeep-purohit/AETHER</div></div><button type="button" class="zoom-trigger" data-zoom-src="photos/burnout-x.webp" data-zoom-caption="BURNOUT-X web application interface" aria-label="Expand screenshot: BURNOUT-X web application interface"><div class="browser-viewport"><picture><source srcset="photos/burnout-x.webp" type="image/webp"><img src="photos/burnout-x.png" alt="BURNOUT-X web application interface" width="1024" height="472" loading="lazy" decoding="async"></picture></div></button></div>
+                            <figcaption>BURNOUT-X dashboard exposing predicted risk tiers and feature attribution outputs. Click image to expand.</figcaption>
+                        </figure>
+
+                        <div class="case-study-grid">
+                            <div class="case-study-block">
+                                <h3>Problem Statement</h3>
+                                <p>Black-box risk scores are difficult for individuals or HR teams to act on because they hide which workload or recovery factors are driving the prediction.</p>
+                            </div>
+                            <div class="case-study-block">
+                                <h3>ML Pipeline &amp; Explainability</h3>
+                                <p>Constructed a 50+ feature engineering pipeline across lifestyle, work intensity, digital activity, and self-reported stress signals (including sleep debt, strain index, and burnout velocity), trained an XGBoost 4-class classifier with 5-fold stratified CV (85.3% validation accuracy, 0.839 F1 in project training runs), and surfaced per-prediction SHAP TreeExplainer attributions via FastAPI.</p>
+                            </div>
                         </div>
-                        <div class="project-body">
-                            <h3>SentinelLite</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> High resource consumption of traditional AVs on legacy systems.
+
+                        <footer class="case-study-footer">
+                            <div class="tag-list">
+                                <span class="tag">Python</span>
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">XGBoost</span>
+                                <span class="tag">SHAP</span>
+                                <span class="tag">Scikit-learn</span>
+                                <span class="tag">React</span>
                             </div>
-                            <p>Professional-grade cybersecurity tool featuring a lightweight heuristic malware detection engine, real-time threat telemetry charts, and an isolated quarantine vault.</p>
-                            <div class="project-tags">
-                                <span>Python</span><span>PyQt5</span><span>SQLite</span><span>Matplotlib</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/TitanGuard-Labs/SentinelLite" target="_blank" rel="noopener noreferrer" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
-                            </div>
-                        </div>
+                            <span style="font-size: 0.8125rem; color: var(--text-muted);">Non-diagnostic analytical system; SHAP explanations exposed via REST API</span>
+                        </footer>
                     </article>
 
-                    <!-- Project 5: DigiTechHealth -->
-                    <article class="project-card" data-category="fullstack" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=800&auto=format&fit=crop" alt="DigiTechHealth Hospital Management" loading="lazy">
-                            <div class="project-category-tag">Full Stack</div>
-                        </div>
-                        <div class="project-body">
-                            <h3>DigiTechHealth</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Fragmented hospital operations and insecure patient record keeping.
-                            </div>
-                            <p>End-to-end Hospital Operations Platform streamlining workflows with stringent RBAC (Role-Based Access Control), secure auth, and a premium glassmorphic UI.</p>
-                            <div class="project-tags">
-                                <span>Flask</span><span>SQLAlchemy</span><span>Tailwind</span><span>SQLite</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/DigiTechHealth" target="_blank" rel="noopener noreferrer" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
-                    
-                    <!-- Project 6: WASP-Guard -->
-                    <article class="project-card" data-category="cybersec ai backend" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop" alt="WASP-Guard Chrome Extension" loading="lazy">
-                            <div class="project-category-tag">Chrome Extension / WASM</div>
-                        </div>
-                        <div class="project-body">
-                            <h3>WASP-Guard</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Traditional spam detectors compromise user privacy by sending email data to the cloud.
-                            </div>
-                            <p>An advanced Chrome Extension that performs <strong>100% client-side</strong> spam detection within Gmail using Python via WebAssembly (Pyodide). Ensures zero data leakage and works offline by running a browser-embedded runtime.</p>
-                            <div class="project-tags">
-                                <span>Python (WASM)</span><span>Pyodide</span><span>Javascript</span><span>Manifest V3</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/Gmail-WASM-Spam-Detector" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                                    <i class="fab fa-github"></i> GitHub Repo
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-                    
-                    <!-- Project 7: Lumina Study -->
-                    <article class="project-card" data-category="fullstack ai backend" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" alt="Lumina Study Platform" loading="lazy">
-                            <div class="project-category-tag">AI Study Planner / MERN</div>
-                        </div>
-                        <div class="project-body">
-                            <h3>Lumina Study</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Students struggle with academic friction, static task lists, and inefficient study habits.
-                            </div>
-                            <p>A high-performance, AI-driven study planning platform. Features AI task decomposition, automated active recall (flashcard generation), and productivity analytics. Built with a premium Glassmorphic Light Theme on the MERN stack.</p>
-                            <div class="project-tags">
-                                <span>MongoDB</span><span>Express.js</span><span>React 18</span><span>Node.js</span><span>Advanced AI</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/lumina-study" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                                    <i class="fab fa-github"></i> GitHub Repo
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 8: Feelio -->
-                    <article class="project-card" data-category="fullstack ai backend" data-aos="fade-up">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop" alt="Feelio Mental Wellness Platform" loading="lazy">
-                            <div class="project-category-tag">AI Mental Wellness / Flask</div>
-                        </div>
-                        <div class="project-body">
-                            <h3>Feelio</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Mental health crises often build slowly through unnoticed emotional shifts and behavioral patterns.
-                            </div>
-                            <p>An advanced open-source emotional awareness platform. Features AI-driven drift detection, burnout probability calculation, and proactive care pathway routing. Integrates real-time sentiment analysis and high-end Chart.js visualizations.</p>
-                            <div class="project-tags">
-                                <span>Python</span><span>Flask 3.0</span><span>MySQL 8.0</span><span>Chart.js 4.4</span><span>AI Engine</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/Feelio" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                                    <i class="fab fa-github"></i> GitHub Repo
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 9: Pharmacy Management API -->
-                    <article class="project-card" data-category="backend" data-aos="fade-up" data-aos-delay="100">
-                        <div class="project-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?q=80&w=800&auto=format&fit=crop" alt="Pharmacy API" loading="lazy">
-                            <div class="project-category-tag">Backend Microservice</div>
-                        </div>
-                        <div class="project-body">
-                            <h3>Pharmacy Management API</h3>
-                            <div class="problem-solved-box">
-                                <strong>Problem:</strong> Need for a secure, scalable, and stateless inventory management backbone.
-                            </div>
-                            <p>Production-ready RESTful API implementing Clean Architecture, JWT Authentication, Marshmallow schema validation, and multi-tier access control.</p>
-                            <div class="project-tags">
-                                <span>Flask API</span><span>JWT</span><span>MySQL</span><span>Docker</span>
-                            </div>
-                            <div class="project-links-row">
-                                <a href="https://github.com/Ratandeep-purohit/Pharmacy-Management-System-REST-API-" target="_blank" rel="noopener noreferrer" class="proj-link-btn"><i class="fab fa-github"></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
                 </div>
-            </div>
-        </section>
 
-        <!-- ═══════════════════════ CTA BANNER ═══════════════════════ -->
-        <section class="cta-banner" aria-label="Call to Action">
-            <div class="container">
-                <div class="cta-banner-inner" data-aos="zoom-in">
-                    <h2>Impressed by the <span class="gradient-text">Architecture</span>?</h2>
-                    <p>Let's build something scalable and intelligent for your organization.</p>
-                    <div class="cta-banner-btns">
-                        <a href="contact.html" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
-                        <a href="resume.pdf" class="btn btn-ghost" download><i class="fas fa-download"></i> Download CV</a>
+                <!-- Supporting Repositories -->
+                <div style="margin-top: 56px;">
+                    <span class="section-eyebrow">Additional Engineering Work</span>
+                    <h2 class="section-title" style="margin-bottom: 20px;">Supporting Repositories</h2>
+                    <div class="grid-3">
+                        <article class="card card-interactive">
+                            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 6px;">LibraTech</h3>
+                            <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 12px;">Flask + SQLAlchemy + MySQL library ERP with circulation tracking, overdue fine calculation, RBAC, and openpyxl reporting.</p>
+                            <a href="https://github.com/Ratandeep-purohit/libratech" target="_blank" rel="noopener noreferrer" class="text-link">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+                        </article>
+
+                        <article class="card card-interactive">
+                            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 6px;">WASP-Guard</h3>
+                            <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 12px;">Manifest V3 Chrome Extension running client-side Python spam classification inside Gmail via Pyodide WebAssembly.</p>
+                            <a href="https://github.com/Ratandeep-purohit/WASP-Guard" target="_blank" rel="noopener noreferrer" class="text-link">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+                        </article>
+
+                        <article class="card card-interactive">
+                            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 6px;">Pharmacy Management REST API</h3>
+                            <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 12px;">Modular Flask REST API with JWT authentication, Marshmallow schema validation, MySQL persistence, and RBAC.</p>
+                            <a href="https://github.com/Ratandeep-purohit/Pharmacy-Management-System-REST-API-" target="_blank" rel="noopener noreferrer" class="text-link">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+                        </article>
                     </div>
                 </div>
             </div>
         </section>
 
-    
     </main>
-    <footer class="footer">
+
+    <footer class="site-footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">RP<span class="dot">.</span></div>
-                <div class="footer-socials">
-                    <a href="https://github.com/Ratandeep-purohit" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/ratandeep-purohit-ab0309304/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:Rajatpurohit183@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <div class="footer-top">
+                <div class="footer-identity">
+                    <strong>Ratandeep Purohit</strong>
+                    <span>Software Engineer I &middot; Backend Systems &amp; Applied AI/ML</span>
                 </div>
-                <div class="footer-links">
-                    <a href="about-ratandeep.html">Profile</a> | <a href="sitemap.xml">Sitemap</a> | <a href="resume.pdf" target="_blank">Resume</a>
-                </div>
+
+                <nav class="footer-nav" aria-label="Footer Navigation">
+                    <a href="projects.html">Projects</a>
+                    <a href="experience.html">Experience</a>
+                    <a href="about-ratandeep.html">Public Profile</a>
+                    <a href="https://github.com/ratandeep-purohit" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ratandeep-purohit-ab0309304/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:rajatpurohit183@outlook.com">Email</a>
+                    <a href="https://drive.google.com/file/d/1YIydFYZQdU5PbP8gW9bLxcF25MDIBzRm/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
+                    <a href="sitemap.xml">Sitemap</a>
+                </nav>
             </div>
+
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year"></span> Ratandeep Purohit. All rights reserved.</p>
-                <p>Designed & Built with <i class="fas fa-heart highlight-text"></i></p>
+                <p>&copy; <span id="current-year">2026</span> Ratandeep Purohit. All rights reserved.</p>
+                <p>Bengaluru / Ahmedabad, India</p>
             </div>
         </div>
     </footer>
-    <script src="script.js" defer></script>
+
+    <script src="script.js?v=7.0" defer></script>
 </body>
 </html>

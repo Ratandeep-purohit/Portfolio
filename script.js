@@ -1,161 +1,275 @@
-// =============================================
-// PORTFOLIO SCRIPT v4.0
-// =============================================
+// Studio-grade interactive layer: theme toggle, sliding segmented controls,
+// card tab switchers, scroll progress, smooth reveals, mobile nav, lightbox.
+(() => {
+    // Apply saved theme immediately before DOMContentLoaded if possible
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    if (savedTheme === 'dark' || savedTheme === 'light') {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    }
+})();
 
 document.addEventListener('DOMContentLoaded', () => {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // ─── 1. YEAR ─────────────────────────────
-    const yr = document.getElementById('current-year');
-    if (yr) yr.textContent = new Date().getFullYear();
-
-    // ─── 2. THEME TOGGLE ─────────────────────
-    const toggleBtn = document.getElementById('theme-toggle');
-    const body = document.body;
-    const saved = localStorage.getItem('theme');
-    const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-    if (saved === 'light' || (!saved && prefersLight)) {
-        body.classList.remove('dark-theme');
-        body.classList.add('light-theme');
-        if (toggleBtn) toggleBtn.querySelector('i').className = 'fas fa-sun';
-    }
-    if (toggleBtn) {
-        toggleBtn.addEventListener('click', () => {
-            const isLight = body.classList.toggle('light-theme');
-            body.classList.toggle('dark-theme', !isLight);
-            toggleBtn.querySelector('i').className = isLight ? 'fas fa-sun' : 'fas fa-moon';
-            localStorage.setItem('theme', isLight ? 'light' : 'dark');
-        });
+    // 1. Dynamic copyright year
+    const yearEl = document.getElementById('current-year');
+    if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
     }
 
-    // ─── 3. HEADER SCROLL ────────────────────
-    const header = document.getElementById('header');
-    if (header) {
-        window.addEventListener('scroll', () => {
-            header.classList.toggle('scrolled', window.scrollY > 50);
-        }, { passive: true });
-    }
-
-    // ─── 4. MOBILE NAV ───────────────────────
-    const hamburger = document.getElementById('hamburger');
-    const navLinks = document.getElementById('navLinks');
-    if (hamburger && navLinks) {
-        hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('open');
-            navLinks.classList.toggle('open');
-        });
-        navLinks.querySelectorAll('a').forEach(a => {
-            a.addEventListener('click', () => {
-                hamburger.classList.remove('open');
-                navLinks.classList.remove('open');
-            });
-        });
-    }
-
-    // ─── 5. ACTIVE NAV LINK ──────────────────
-    const page = window.location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('.nav-links a').forEach(a => {
-        a.classList.toggle('active', a.getAttribute('href') === page ||
-            (page === '' && a.getAttribute('href') === 'index.html'));
-    });
-
-    // ─── 6. TYPING ANIMATION ─────────────────
-    const el = document.getElementById('typingText');
-    if (el) {
-        const words = ['Intelligent APIs.', 'Scalable Systems.', 'AI Solutions.', 'Beautiful UIs.', 'Fast Backends.'];
-        let wi = 0, ci = 0, del = false;
-        const type = () => {
-            const w = words[wi];
-            el.textContent = w.substring(0, del ? --ci : ++ci);
-            let speed = del ? 45 : 95;
-            if (!del && ci === w.length) { del = true; speed = 2200; }
-            else if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; speed = 450; }
-            setTimeout(type, speed);
+    // 2. Theme Toggle (Light Editorial default / Obsidian Studio Dark)
+    const themeToggle = document.getElementById('theme-toggle');
+    if (themeToggle) {
+        const updateThemeLabel = () => {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            themeToggle.setAttribute('aria-pressed', String(isDark));
+            themeToggle.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
         };
-        setTimeout(type, 1200);
+        updateThemeLabel();
+
+        themeToggle.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            const next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('portfolio-theme', next);
+            updateThemeLabel();
+        });
     }
 
-    // ─── 7. COUNTER ANIMATION ─────────────────
-    const animateCounter = (el) => {
-        const target = +el.getAttribute('data-target');
-        const duration = 1800;
-        const start = performance.now();
-        const step = (now) => {
-            const pct = Math.min((now - start) / duration, 1);
-            const eased = 1 - Math.pow(1 - pct, 3);
-            el.textContent = Math.floor(eased * target) + (target >= 500 ? '+' : '+');
-            if (pct < 1) requestAnimationFrame(step);
-            else el.textContent = target + '+';
-        };
-        requestAnimationFrame(step);
+    // 3. Sticky header elevation & scroll progress hairline
+    const header = document.querySelector('.site-header');
+    const progressBar = document.querySelector('.scroll-progress');
+    let ticking = false;
+
+    const updateScrollUI = () => {
+        const y = window.scrollY;
+        if (header) {
+            header.classList.toggle('is-scrolled', y > 10);
+        }
+        if (progressBar) {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const ratio = docHeight > 0 ? Math.min(Math.max(y / docHeight, 0), 1) : 0;
+            progressBar.style.transform = `scaleX(${ratio})`;
+        }
+        ticking = false;
     };
 
-    // ─── 9. INTERSECTION OBSERVER ────────────
-    const io = new IntersectionObserver((entries, obs) => {
-        entries.forEach(entry => {
-            if (!entry.isIntersecting) return;
-            const el = entry.target;
-            // AOS animations
-            if (el.hasAttribute('data-aos')) el.classList.add('aos-in');
-            // Counter
-            if (el.classList.contains('stat-number')) animateCounter(el);
-            obs.unobserve(el);
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            requestAnimationFrame(updateScrollUI);
+            ticking = true;
+        }
+    }, { passive: true });
+    updateScrollUI();
+
+    // 4. Accessible mobile navigation
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.getElementById('primary-nav');
+
+    if (navToggle && navMenu) {
+        const setMenuOpen = (open) => {
+            navMenu.classList.toggle('is-open', open);
+            navToggle.setAttribute('aria-expanded', String(open));
+        };
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+            setMenuOpen(!isOpen);
         });
-    }, { threshold: 0.15 });
 
-    document.querySelectorAll('[data-aos], .stat-number').forEach(el => io.observe(el));
+        navMenu.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => setMenuOpen(false));
+        });
 
-    // ─── 10. PROJECT FILTER ──────────────────
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.project-card[data-category]');
-    if (filterBtns.length && cards.length) {
-        filterBtns.forEach(btn => {
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && navMenu.classList.contains('is-open')) {
+                setMenuOpen(false);
+                navToggle.focus();
+            }
+        });
+    }
+
+    // 5. Sliding Segmented Controls (works for project filters & tab switchers)
+    const positionThumb = (control) => {
+        const thumb = control.querySelector('.segmented-thumb');
+        const activeBtn = control.querySelector('.segmented-btn.active');
+        if (!thumb || !activeBtn) return;
+
+        const ctrlRect = control.getBoundingClientRect();
+        const btnRect = activeBtn.getBoundingClientRect();
+        const leftOffset = btnRect.left - ctrlRect.left - 4;
+        const topOffset = btnRect.top - ctrlRect.top - 4;
+        thumb.style.width = `${btnRect.width}px`;
+        thumb.style.height = `${btnRect.height}px`;
+        thumb.style.transform = `translate3d(${leftOffset}px, ${topOffset}px, 0)`;
+    };
+
+    const segmentedControls = document.querySelectorAll('.segmented-control');
+    segmentedControls.forEach((control) => {
+        requestAnimationFrame(() => positionThumb(control));
+        window.addEventListener('resize', () => positionThumb(control), { passive: true });
+    });
+
+    // 6. Interactive Tab Panels (Production Showcase + Case Study Inspector)
+    document.querySelectorAll('[data-tab-control]').forEach((control) => {
+        const targetScopeId = control.getAttribute('data-tab-control');
+        const scope = targetScopeId ? document.getElementById(targetScopeId) : null;
+        if (!scope) return;
+
+        const buttons = control.querySelectorAll('.segmented-btn');
+        const panels = scope.querySelectorAll('[data-tab-panel]');
+
+        buttons.forEach((btn) => {
             btn.addEventListener('click', () => {
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                const f = btn.dataset.filter;
-                cards.forEach(c => {
-                    const cats = c.dataset.category.split(' ');
-                    const show = f === 'all' || cats.includes(f);
-                    c.style.opacity = '0';
-                    c.style.transform = 'translateY(20px)';
-                    setTimeout(() => {
-                        c.style.display = show ? 'flex' : 'none';
-                        if (show) {
-                            requestAnimationFrame(() => {
-                                c.style.opacity = '1';
-                                c.style.transform = 'translateY(0)';
-                            });
-                        }
-                    }, 200);
+                const targetKey = btn.getAttribute('data-tab');
+                buttons.forEach((other) => {
+                    const active = other === btn;
+                    other.classList.toggle('active', active);
+                    other.setAttribute('aria-selected', String(active));
                 });
+                panels.forEach((panel) => {
+                    const show = panel.getAttribute('data-tab-panel') === targetKey;
+                    panel.hidden = !show;
+                });
+                positionThumb(control);
+            });
+        });
+    });
+
+    // 7. Project Category Filtering (projects.html)
+    const filterControl = document.querySelector('[data-filter-group]');
+    const projectItems = document.querySelectorAll('[data-project-item]');
+
+    if (filterControl && projectItems.length) {
+        const filterButtons = filterControl.querySelectorAll('.segmented-btn');
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter') || 'all';
+
+                filterButtons.forEach((other) => {
+                    const isActive = other === btn;
+                    other.classList.toggle('active', isActive);
+                    other.setAttribute('aria-pressed', String(isActive));
+                });
+
+                projectItems.forEach((item) => {
+                    const categories = (item.getAttribute('data-categories') || '').split(/\s+/);
+                    const visible = filter === 'all' || categories.includes(filter);
+                    item.hidden = !visible;
+                    if (visible) {
+                        item.classList.add('is-visible');
+                    }
+                });
+
+                positionThumb(filterControl);
             });
         });
     }
 
-    // ─── 11. SMOOTH SCROLL NAV ───────────────
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-        a.addEventListener('click', e => {
-            const id = a.getAttribute('href').slice(1);
-            const target = document.getElementById(id);
-            if (target) {
-                e.preventDefault();
-                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    // 8. Smooth pointer-tracking surface sheen on interactive cards
+    if (!prefersReducedMotion && window.matchMedia('(pointer: fine)').matches) {
+        document.querySelectorAll('.card-interactive').forEach((card) => {
+            card.addEventListener('pointermove', (e) => {
+                const rect = card.getBoundingClientRect();
+                card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+                card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+            });
+        });
+    }
+
+    // 9. Smooth scroll reveals
+    const revealTargets = document.querySelectorAll('.reveal');
+    if (revealTargets.length) {
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+            revealTargets.forEach((el) => el.classList.add('is-visible'));
+        } else {
+            const io = new IntersectionObserver(
+                (entries, observer) => {
+                    entries.forEach((entry) => {
+                        if (!entry.isIntersecting) return;
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    });
+                },
+                { threshold: 0.05, rootMargin: '0px 0px -20px 0px' }
+            );
+            revealTargets.forEach((el) => io.observe(el));
+        }
+    }
+
+    // 10. Copy email button
+    document.querySelectorAll('[data-copy-email]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+            const email = btn.getAttribute('data-copy-email');
+            const status = document.getElementById('copy-status');
+            if (!email) return;
+
+            try {
+                await navigator.clipboard.writeText(email);
+                if (status) {
+                    status.textContent = 'Copied to clipboard';
+                    setTimeout(() => {
+                        status.textContent = '';
+                    }, 2500);
+                }
+            } catch {
+                if (status) {
+                    status.textContent = email;
+                }
             }
         });
     });
 
-    // ─── 12. TILT ON ABOUT IMAGE ─────────────
-    document.querySelectorAll('[data-tilt]').forEach(el => {
-        el.addEventListener('mousemove', e => {
-            const { left, top, width, height } = el.getBoundingClientRect();
-            const rx = ((e.clientY - top) / height - 0.5) * -12;
-            const ry = ((e.clientX - left) / width - 0.5) * 12;
-            el.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(1.02,1.02,1.02)`;
-            el.style.transition = 'none';
+    // 11. Accessible image lightbox
+    const zoomTriggers = document.querySelectorAll('[data-zoom-src]');
+    if (zoomTriggers.length) {
+        const backdrop = document.createElement('div');
+        backdrop.className = 'lightbox';
+        backdrop.setAttribute('role', 'dialog');
+        backdrop.setAttribute('aria-modal', 'true');
+        backdrop.setAttribute('aria-label', 'Image Preview');
+        backdrop.innerHTML = `
+            <div class="lightbox-panel">
+                <div class="lightbox-bar">
+                    <span class="lightbox-caption"></span>
+                    <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+                </div>
+                <div class="lightbox-body">
+                    <img src="" alt="">
+                </div>
+            </div>
+        `;
+        document.body.appendChild(backdrop);
+
+        const lbImg = backdrop.querySelector('img');
+        const lbCaption = backdrop.querySelector('.lightbox-caption');
+        const lbClose = backdrop.querySelector('.lightbox-close');
+        let lastFocused = null;
+
+        const closeLightbox = () => {
+            backdrop.classList.remove('is-open');
+            if (lastFocused) lastFocused.focus();
+        };
+
+        zoomTriggers.forEach((trigger) => {
+            trigger.addEventListener('click', () => {
+                lastFocused = trigger;
+                lbImg.src = trigger.getAttribute('data-zoom-src') || '';
+                lbImg.alt = trigger.getAttribute('data-zoom-caption') || 'Preview image';
+                lbCaption.textContent = trigger.getAttribute('data-zoom-caption') || '';
+                backdrop.classList.add('is-open');
+                lbClose.focus();
+            });
         });
-        el.addEventListener('mouseleave', () => {
-            el.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale3d(1,1,1)';
-            el.style.transition = 'transform .5s ease';
+
+        lbClose.addEventListener('click', closeLightbox);
+        backdrop.addEventListener('click', (e) => {
+            if (e.target === backdrop) closeLightbox();
         });
-    });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && backdrop.classList.contains('is-open')) {
+                closeLightbox();
+            }
+        });
+    }
 });
