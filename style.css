@@ -1133,6 +1133,14 @@ html[data-theme="dark"] .hero-section::after {
   background-color: #ffffff;
 }
 
+.browser-viewport picture,
+.profile-photo-frame picture,
+.cert-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .browser-viewport img {
   width: 100%;
   height: 100%;
@@ -1152,7 +1160,15 @@ html[data-theme="dark"] .hero-section::after {
   object-position: left top;
 }
 
-.zoom-trigger:hover .browser-viewport img {
+.zoom-trigger:hover .browser-viewport picture,
+.profile-photo-frame picture,
+.cert-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.browser-viewport img {
   transform: scale(1.025);
 }
 
@@ -1590,7 +1606,7 @@ html[data-theme="dark"] .hero-section::after {
 }
 
 .cert-media {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 11;
   background-color: var(--bg-subtle);
   border-bottom: 1px solid var(--border);
   overflow: hidden;
@@ -1600,6 +1616,7 @@ html[data-theme="dark"] .hero-section::after {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   transition: transform 480ms var(--ease-spring);
 }
 
